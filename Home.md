@@ -5,3 +5,5 @@
 [Requirements Spreadsheet](https://emailsc-my.sharepoint.com/:x:/g/personal/bscain_email_sc_edu/EbIhLqoL4p1JmsCbeCK8eJQBGjPjIa0Ty4wwhMIx8RsKkw?e=gXDwf4)
 
 [Requirements Questions](https://emailsc-my.sharepoint.com/:w:/g/personal/bscain_email_sc_edu/EWo3pT14cPhMi3_r4iqLUQcBFjtekzPnpQNyOM98AYwDHA?e=TKp6kw)
+
+[UML](https://lucid.app/lucidchart/803a64d0-0e36-424e-9c51-7632ceb4f74e/edit?viewport_loc=-12%2C-11%2C1816%2C872%2C0_0&invitationId=inv_90965f8c-9a01-41d8-8574-4ffc6a09c0c1)
